@@ -12,5 +12,17 @@
   </head>
   <body>
     <h1>meilleur projet</h1>
+
+    <main id="stage"></main>
+
+    <script src="karaoke.js"></script>
+
+    <script type="module">
+      const k = new Karaoke(document.getElementById("stage"), {
+        compressWhitespace: true,
+      });
+      await k.load("JB-Letmeloveyou.lrc");
+      k.play();
+    </script>
   </body>
 </html>

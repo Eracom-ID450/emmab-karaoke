@@ -8,6 +8,24 @@
       body {
         font-family: system-ui;
       }
+
+      /* all lines visible, current one highlighted */
+      .karaoke .karaoke-line {
+        font-size: 1.5rem;
+        margin: 0.4em 0;
+        opacity: 0.35;
+        transition:
+          opacity 0.2s,
+          color 0.2s;
+      }
+      .karaoke .karaoke-past {
+        opacity: 0.6;
+      }
+      .karaoke .karaoke-current {
+        opacity: 1;
+        font-weight: bold;
+        color: magenta;
+      }
     </style>
   </head>
   <body>

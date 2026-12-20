@@ -26,6 +26,17 @@
         font-weight: bold;
         color: rgb(255, 147, 24);
       }
+
+      #video {
+        width: 100vw;
+        height: 100vh;
+        object-fit: cover;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        outline-offset: -8px;
+      }
     </style>
   </head>
   <body>
@@ -42,5 +53,7 @@
       await k.load("JB-Letmeloveyou.lrc");
       k.play();
     </script>
+
+    <video id="video" src=" img ">autoplay muted loading="eager" loop</video>
   </body>
 </html>
